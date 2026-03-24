@@ -1,0 +1,14 @@
+# 忽略大文件和临时文件
+__pycache__/
+*.pyc
+*.log
+.temp/
+.screenshots/
+qcc_data/
+reports/
+node_modules/
+*.pdf
+*.xlsx
+*.docx
+.DS_Store
+Thumbs.db
